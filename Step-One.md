@@ -1,1 +1,1 @@
- <https://inkpaper.io/>
+ <http://inkpaper.io/>
